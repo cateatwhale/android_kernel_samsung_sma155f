@@ -4,7 +4,7 @@ set -euo pipefail
 
 # -------- KernelSU variant selection (must run before logging/config setup) --------
 # Default to no KernelSU variant if none of --ksu / --ksun / --ksun-lkm / --bakasu is passed.
-KSU_VARIANT="none"
+KSU_VARIANT="bakasu"
 KSU_FLAG_COUNT=0
 for _arg in "$@"; do
     case "$_arg" in
